@@ -82,15 +82,24 @@ Close the game and delete `SkipCheckpoint.asi` and `SkipCheckpoint.ini`.
 - [VISE](https://github.com/letilav0/VISE) by letilav0 (MIT): the plugin interface, and how the pause menu is read and closed
 - [ViceHook](https://github.com/0x000NULL/vicehook) (MIT): runs this on setups without VISE
 
-## Not open source
+## Build it yourself
+
+```sh
+pip install ziglang
+./build.sh
+```
+
+Runs the tests and writes `dist/SkipCheckpoint.zip`. Needs Linux (or WSL), Python 3 and g++.
+
+## Licence
 
 > [!IMPORTANT]
-> **Copyright (c) 2026 ywsav. All rights reserved.** The source code is private. The releases are free to download and use.
+> **Copyright (c) 2026 ywsav. All rights reserved.** The source code is public to read, but it is not under an open-source licence. The releases are free to download and use.
 
 | You may | Not without written permission |
 |---|---|
 | Download it here and play with it for free | Re-upload, mirror or share it |
-| Change its settings | Publish a changed, ported or renamed version |
+| Change its settings, read and build the code | Publish a changed, ported or renamed version |
 | Show it in videos, streams and screenshots | Put it in another mod, pack or menu, or copy its code |
 
 Full terms: [LICENSE](LICENSE). Parts from other projects keep their own licences: [THIRD_PARTY.txt](THIRD_PARTY.txt). To ask for permission, [open an issue](../../issues).

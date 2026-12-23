@@ -2,8 +2,8 @@ Skip Checkpoint
 Copyright (c) 2026 ywsav. All rights reserved.
 https://github.com/ywsav/skip-checkpoint
 
-Skip Checkpoint is NOT open source. Its source code is private. This licence
-covers the released files, this version and every later one, and the source
+The source code of Skip Checkpoint is public so you can read it. It is NOT under
+an open-source licence. This licence covers the released files, this version and every later one, and the source
 code, icons, banner, pictures, text and design.
 
 YOU MAY
@@ -11,6 +11,7 @@ YOU MAY
   from a mod page run by ywsav, install it, and use it for your own
   single-player game, free of charge.
 - Change its settings file for your own use.
+- Read the source code, and build it unchanged for your own use.
 - Show it in videos, streams, screenshots and reviews. A link back is welcome.
 
 YOU MAY NOT, without written permission from ywsav first
@@ -18,7 +19,7 @@ YOU MAY NOT, without written permission from ywsav first
 - Put it, or any part of it, in another mod, mod pack, menu, tool or website.
 - Publish a changed, translated, ported, renamed or converted version.
 - Decompile it or copy its code, except where the law allows it regardless.
-- Have, use or share its source code.
+- Reuse or share its source code.
 - Sell it, put it behind a paywall, or earn money from giving people access.
 - Say or suggest that you made it, or remove this notice or the credits.
 
