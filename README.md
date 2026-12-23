@@ -4,6 +4,8 @@
 
 **Stuck on a part of a mission? Pause, pick Skip Checkpoint, keep playing.** GTA VI only offers its own skip after you fail the same part several times. This puts it in the pause menu.
 
+💬 Join my Discord: https://discord.gg/Pkmt8JjHfd
+
 > [!WARNING]
 > **Beta.** Keep a manual save in a separate slot before you skip anything. See [what has been tested](#what-has-been-tested).
 
