@@ -1,0 +1,22 @@
+name: It worked, or it didn't
+description: Tell us how a skip went
+body:
+  - type: input
+    id: runner
+    attributes: {label: Runner and version, placeholder: VODKA 1.5.0}
+    validations: {required: true}
+  - type: input
+    id: loader
+    attributes: {label: Mod loader and version, placeholder: VISE 0.9.8}
+    validations: {required: true}
+  - type: input
+    id: mission
+    attributes: {label: Mission, and which part, placeholder: Feng Shui, second objective}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: What happened}
+    validations: {required: true}
+  - type: textarea
+    id: log
+    attributes: {label: The SkipCheckpoint lines from vise.log or ViceHook.log, render: text}
